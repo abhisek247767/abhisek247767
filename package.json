@@ -14,8 +14,14 @@
     "typescript": "^5.0.0"
   },
   "dependencies": {
-    "@imgly/background-removal": "^1.7.0",
-    "@vladmandic/face-api": "^1.7.15",
-    "sharp": "^0.35.3"
+    "@imgly/background-removal-node": "^1.4.5",
+    "jimp": "^1.6.1"
+  },
+  "trustedDependencies": [
+    "onnxruntime-node",
+    "sharp"
+  ],
+  "overrides": {
+    "sharp": "0.33.5"
   }
 }

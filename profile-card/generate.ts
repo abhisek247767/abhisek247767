@@ -1,6 +1,11 @@
 import { writeFileSync, mkdirSync, readFileSync } from "fs";
 import path from "path";
-import sharp from "sharp";
+import {
+  cutoutSubject,
+  loadAvatarBlob,
+  renderAsciiFromBlob,
+  type AsciiTheme,
+} from "./ascii";
 
 const CONFIG_PATH = path.join(import.meta.dir, "config.json");
 const OUTPUT_DIR = path.join(import.meta.dir, "output");
@@ -8,14 +13,18 @@ const OUTPUT_DIR = path.join(import.meta.dir, "output");
 const FONT_SIZE = 14;
 const CHAR_WIDTH = FONT_SIZE * 0.6;
 const LINE_HEIGHT = FONT_SIZE * 1.6;
-const PADDING = 24;
-const GAP_COLS = 4;
-const ART_COLS = 46;
-const ART_ROWS = 30;
+// Higher-resolution ASCII art on the left, matching gh-ascii's cell geometry (4.8 x 9.6).
+const ASCII_FONT_SIZE = 8;
+const ASCII_CHAR_WIDTH = 4.8;
+const ASCII_LINE_HEIGHT = 9.6;
+const ASCII_COLS = 100;
+const PADDING = 28;
+const GAP = 32;
 const INFO_COLS = 52;
-const NUM_TONES = 4;
+const MONO_FONT = "'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace";
 const RAMP =
-" .'`^\",:;Il!i~+_-?][}{1)(|\\/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$";
+  " .'`^\",:;Il!i~+_-?][}{1)(|\\/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$";
+
 type InfoRow = { label: string; value: string | { text: string; fill: string }[] };
 
 type Config = {
@@ -39,36 +48,37 @@ type Stats = {
 };
 
 type Theme = {
+  mode: AsciiTheme;
   bg: string;
   border: string;
   text: string;
   muted: string;
   accent: string;
-  art: string[];
+  art: string;
   green: string;
   red: string;
 };
 
-type ArtCell = { char: string; toneIndex: number };
-
-const THEMES: Record<"light" | "dark", Theme> = {
+const THEMES: Record<AsciiTheme, Theme> = {
   light: {
+    mode: "light",
     bg: "#ffffff",
     border: "#d0d7de",
     text: "#24292f",
     muted: "#d18616",
     accent: "#000000",
-    art: ["#000000", "#000000", "#000000", "#000000"],
+    art: "#24292f",
     green: "#1a7f37",
     red: "#cf222e",
   },
   dark: {
+    mode: "dark",
     bg: "#0d1117",
     border: "#30363d",
     text: "#c9d1d9",
     muted: "#d18616",
     accent: "#ffffff",
-    art: ["#ffffff", "#ffffff", "#ffffff", "#ffffff"],
+    art: "#c9d1d9",
     green: "#3fb950",
     red: "#f85149",
   },
@@ -150,7 +160,7 @@ async function fetchStats(login: string): Promise<Stats> {
     );
     commits += data.user.contributionsCollection.totalCommitContributions;
     contributions += data.user.contributionsCollection.contributionCalendar.totalContributions;
-    
+
     // Calculate additions from contribution calendar
     if (data.user.contributionsCollection.contributionCalendar.weeks) {
       data.user.contributionsCollection.contributionCalendar.weeks.forEach((week: any) => {
@@ -160,7 +170,7 @@ async function fetchStats(login: string): Promise<Stats> {
       });
     }
   }
-  
+
   // Estimate deletions (GitHub doesn't provide this directly in the API)
   deletions = Math.floor(additions * 0.25);
 
@@ -183,127 +193,54 @@ function escapeXml(s: string): string {
     .replace(/"/g, "&quot;");
 }
 
-// Crop to center of image (simulates face crop)
-async function cropToFace(buffer: Buffer): Promise<Buffer> {
-  try {
-    console.log("Cropping to center...");
-    const metadata = await sharp(buffer).metadata();
-    if (metadata.width && metadata.height) {
-      const size = Math.min(metadata.width, metadata.height);
-      const left = Math.floor((metadata.width - size) / 2);
-      const top = Math.floor((metadata.height - size) / 2);
-      const result = await sharp(buffer)
-        .extract({ left, top, width: size, height: size })
-        .toBuffer();
-      return Buffer.from(result);
-    }
-    return buffer;
-  } catch (error) {
-    console.warn("Center crop failed, using original image:", (error as Error).message);
-    return buffer;
-  }
-}
-
-// Turns any image (local file path or URL) into a grid of density characters + tone buckets.
-async function imageToAsciiGrid(source: string, cols: number, rows: number): Promise<ArtCell[][]> {
-  let buffer = /^https?:\/\//.test(source)
-    ? Buffer.from(await (await fetch(source)).arrayBuffer())
-    : readFileSync(path.isAbsolute(source) ? source : path.join(import.meta.dir, source));
-
-  // Step 1: Crop to face
-  console.log("Cropping to center...");
-  const cropped = await cropToFace(buffer);
-  buffer = Buffer.from(cropped);
-
-  // Step 2: Sharpen
-  console.log("Sharpening...");
-  // Step 3: Resize to 46×30
-  console.log(`Resizing to ${cols}×${rows}...`);
-  const { data, info } = await sharp(buffer)
-    .resize(cols, rows, { fit: "fill" })
-    .sharpen({
-      sigma: 2,
-      m1: 1.5,
-      m2: 3,
-    })
-    .greyscale()
-    .normalize()
-    .raw()
-    .toBuffer({ resolveWithObject: true });
-
-  // Step 5: ASCII conversion
-  console.log("Converting to ASCII...");
-  const grid: ArtCell[][] = [];
-  for (let y = 0; y < rows; y++) {
-    const row: ArtCell[] = [];
-    for (let x = 0; x < cols; x++) {
-      const darkness = 1 - data[y * info.width + x] / 255;
-      const toneIdx = Math.min(NUM_TONES - 1, Math.floor(darkness * NUM_TONES));
-      
-      // Background threshold - increased to remove more noise
-      if (darkness < 0.7) {
-        row.push({
-          char: " ",
-          toneIndex: 0,
-        });
-        continue;
-      }
-
-      const rampIdx = Math.min(
-        RAMP.length - 1,
-        Math.floor(darkness * RAMP.length)
-      );
-
-      row.push({
-        char: RAMP[rampIdx],
-        toneIndex: toneIdx,
-      });
-    }
-    grid.push(row);
-  }
-  return grid;
-}
-
 // Generic radial density placeholder, used only if no image could be loaded.
-function defaultArtGrid(rows: number, cols: number): ArtCell[][] {
+function defaultArtLines(rows = 46, cols = ASCII_COLS): string[] {
   const cx = cols / 2;
   const cy = rows / 2;
-  const aspect = LINE_HEIGHT / CHAR_WIDTH;
+  const aspect = ASCII_LINE_HEIGHT / ASCII_CHAR_WIDTH;
   const maxDist = Math.sqrt(cx * cx + (cy * aspect) ** 2);
 
-  const grid: ArtCell[][] = [];
+  const lines: string[] = [];
   for (let y = 0; y < rows; y++) {
-    const row: ArtCell[] = [];
+    let line = "";
     for (let x = 0; x < cols; x++) {
       const dist = Math.sqrt((x - cx) ** 2 + ((y - cy) * aspect) ** 2);
       const darkness = 1 - Math.min(1, dist / (maxDist * 0.75));
       const rampIdx = Math.max(0, Math.floor(darkness * (RAMP.length - 1)));
-      const toneIdx = Math.max(0, Math.min(NUM_TONES - 1, Math.floor(darkness * NUM_TONES)));
-      row.push({ char: RAMP[rampIdx], toneIndex: toneIdx });
+      line += RAMP[rampIdx];
     }
-    grid.push(row);
+    lines.push(line.trimEnd());
   }
-  return grid;
+  return lines;
 }
 
-function customArtGrid(lines: string[]): ArtCell[][] {
-  return lines.map((line, y) => Array.from(line).map((char) => ({ char, toneIndex: y % NUM_TONES })));
-}
-
-async function resolveArtGrid(config: Config, stats: Stats): Promise<ArtCell[][]> {
+async function resolveAsciiByTheme(
+  config: Config
+): Promise<Record<AsciiTheme, string[]>> {
   if (config.asciiArt && config.asciiArt.length > 0) {
-    return customArtGrid(config.asciiArt);
+    return { light: config.asciiArt, dark: config.asciiArt };
   }
-  
-  const infoLineCount = calculateInfoLineCount(config, stats);
-  const artRows = infoLineCount; // Match art height to info lines
-  
-  const source = config.avatarImage || `https://github.com/${config.githubUsername}.png?size=200`;
+
+  const source =
+    config.avatarImage ||
+    `https://github.com/${config.githubUsername}.png?size=400`;
   try {
-    return await imageToAsciiGrid(source, ART_COLS, artRows);
+    console.log(`Loading avatar from ${source}...`);
+    const rawBlob = await loadAvatarBlob(source);
+    console.log("Removing background (ONNX matting)...");
+    const processedBlob = await cutoutSubject(rawBlob);
+    console.log(`Rendering ASCII art (${ASCII_COLS} cols) for light & dark themes...`);
+    const [light, dark] = await Promise.all([
+      renderAsciiFromBlob(processedBlob, "light", ASCII_COLS),
+      renderAsciiFromBlob(processedBlob, "dark", ASCII_COLS),
+    ]);
+    return { light, dark };
   } catch (error) {
-    console.error(`Could not load avatar image from "${source}" (${(error as Error).message}); using placeholder art.`);
-    return defaultArtGrid(artRows, ART_COLS);
+    console.error(
+      `Could not load avatar image from "${source}" (${(error as Error).message}); using placeholder art.`
+    );
+    const fallback = defaultArtLines();
+    return { light: fallback, dark: fallback };
   }
 }
 
@@ -322,7 +259,9 @@ function buildInfoLines(config: Config, stats: Stats): InfoRow[][] {
     config.contact.email && { label: "Email", value: config.contact.email },
     config.contact.linkedin && {
       label: "LinkedIn",
-      value: config.contact.linkedin.replace(/^https?:\/\/(www\.)?linkedin\.com\/in\//, "").replace(/\/$/, ""),
+      value: config.contact.linkedin
+        .replace(/^https?:\/\/(www\.)?linkedin\.com\/in\//, "")
+        .replace(/\/$/, ""),
     },
     config.contact.twitter && {
       label: "X",
@@ -332,7 +271,10 @@ function buildInfoLines(config: Config, stats: Stats): InfoRow[][] {
       label: "GitHub",
       value: config.contact.github,
     },
-    config.contact.website && { label: "Website", value: config.contact.website.replace(/^https?:\/\//, "") },
+    config.contact.website && {
+      label: "Website",
+      value: config.contact.website.replace(/^https?:\/\//, ""),
+    },
   ].filter(Boolean) as InfoRow[];
 
   const statsRows: InfoRow[] = [
@@ -340,37 +282,28 @@ function buildInfoLines(config: Config, stats: Stats): InfoRow[][] {
     { label: "Stars", value: stats.stars.toLocaleString() },
     { label: "Commits", value: stats.commits.toLocaleString() },
     { label: "Followers", value: stats.followers.toLocaleString() },
-    { label: "Lines of Code on GitHub", value: [
-      { text: (stats.additions + stats.deletions).toLocaleString(), fill: "text" },
-      { text: " (", fill: "text" },
-      { text: `${stats.additions.toLocaleString()}++`, fill: "green" },
-      { text: ", ", fill: "text" },
-      { text: `${stats.deletions.toLocaleString()}--`, fill: "red" },
-      { text: ")", fill: "text" },
-    ] as { text: string; fill: string }[] },
+    {
+      label: "Lines of Code on GitHub",
+      value: [
+        { text: (stats.additions + stats.deletions).toLocaleString(), fill: "text" },
+        { text: " (", fill: "text" },
+        { text: `${stats.additions.toLocaleString()}++`, fill: "green" },
+        { text: ", ", fill: "text" },
+        { text: `${stats.deletions.toLocaleString()}--`, fill: "red" },
+        { text: ")", fill: "text" },
+      ] as { text: string; fill: string }[],
+    },
   ];
 
   return [config.systemInfo, contactRows, statsRows];
 }
 
-function calculateInfoLineCount(config: Config, stats: Stats): number {
-  const sections = buildInfoLines(config, stats);
-  const sectionTitles = ["", "Contact", "GitHub Stats"];
-  
-  let count = 0;
-  sections.forEach((rows, i) => {
-    if (sectionTitles[i]) {
-      count++; // Section header
-    }
-    count += rows.length; // Data rows
-  });
-  
-  return count;
-}
-
-function buildCard(config: Config, stats: Stats, artGrid: ArtCell[][], theme: Theme): string {
-  const artCols = Math.max(ART_COLS, ...artGrid.map((r) => r.length));
-
+function buildCard(
+  config: Config,
+  stats: Stats,
+  asciiLines: string[],
+  theme: Theme
+): string {
   const sections = buildInfoLines(config, stats);
   const sectionTitles = [`${config.promptUser}@${config.promptHost}`, "Contact", "GitHub Stats"];
 
@@ -379,32 +312,40 @@ function buildCard(config: Config, stats: Stats, artGrid: ArtCell[][], theme: Th
 
   sections.forEach((rows, i) => {
     if (sectionTitles[i]) {
-      infoLines.push({ segments: [{ text: sectionHeader(sectionTitles[i], INFO_COLS), fill: theme.accent }] });
+      infoLines.push({
+        segments: [{ text: sectionHeader(sectionTitles[i], INFO_COLS), fill: theme.accent }],
+      });
     }
-    
+
     // GitHub Stats section: 2-column grid layout
     if (sectionTitles[i] === "GitHub Stats") {
       const pairs = [];
       for (let j = 0; j < rows.length; j += 2) {
         pairs.push([rows[j], rows[j + 1]]);
       }
-      
-      const colWidth = INFO_COLS / 2;
+
       pairs.forEach((pair) => {
         const segments: { text: string; fill: string }[] = [];
         pair.forEach((row, colIndex) => {
           if (!row) return;
-          const valueSegments = typeof row.value === 'string' 
-            ? [{ text: row.value, fill: theme.text }]
-            : row.value.map((seg: { text: string; fill: string }) => ({
-                text: seg.text,
-                fill: seg.fill === 'text' ? theme.text : (seg.fill === 'green' ? theme.green : (seg.fill === 'red' ? theme.red : theme.text))
-              }));
-          
-          const x = colIndex * colWidth;
+          const valueSegments =
+            typeof row.value === "string"
+              ? [{ text: row.value, fill: theme.text }]
+              : row.value.map((seg: { text: string; fill: string }) => ({
+                  text: seg.text,
+                  fill:
+                    seg.fill === "text"
+                      ? theme.text
+                      : seg.fill === "green"
+                        ? theme.green
+                        : seg.fill === "red"
+                          ? theme.red
+                          : theme.text,
+                }));
+
           segments.push({ text: padLabel(row.label, 12), fill: theme.muted });
           segments.push(...valueSegments);
-          if (colIndex === 0) {
+          if (colIndex === 0 && pair[1]) {
             segments.push({ text: " | ", fill: theme.muted });
           }
         });
@@ -414,71 +355,90 @@ function buildCard(config: Config, stats: Stats, artGrid: ArtCell[][], theme: Th
       // Other sections: single column layout
       const labelWidth = Math.max(...rows.map((r) => r.label.length), 0);
       for (const row of rows) {
-        const valueSegments = typeof row.value === 'string' 
-          ? [{ text: row.value, fill: theme.text }]
-          : row.value.map((seg: { text: string; fill: string }) => ({
-              text: seg.text,
-              fill: seg.fill === 'text' ? theme.text : (seg.fill === 'green' ? theme.green : (seg.fill === 'red' ? theme.red : theme.text))
-            }));
-        
+        const valueSegments =
+          typeof row.value === "string"
+            ? [{ text: row.value, fill: theme.text }]
+            : row.value.map((seg: { text: string; fill: string }) => ({
+                text: seg.text,
+                fill:
+                  seg.fill === "text"
+                    ? theme.text
+                    : seg.fill === "green"
+                      ? theme.green
+                      : seg.fill === "red"
+                        ? theme.red
+                        : theme.text,
+              }));
+
         infoLines.push({
-          segments: [
-            { text: padLabel(row.label, labelWidth), fill: theme.muted },
-            ...valueSegments,
-          ],
+          segments: [{ text: padLabel(row.label, labelWidth), fill: theme.muted }, ...valueSegments],
         });
       }
     }
   });
 
-  const totalRows = Math.max(artGrid.length, infoLines.length);
+  const asciiCols = Math.max(...asciiLines.map((l) => l.length), 1);
+  const maxInfoChars = Math.max(
+    INFO_COLS,
+    ...infoLines.map((line) => line.segments.reduce((sum, seg) => sum + seg.text.length, 0))
+  );
 
-  const artColStart = PADDING;
-  const infoColStart = PADDING + (artCols + GAP_COLS) * CHAR_WIDTH;
-  const width = infoColStart + INFO_COLS * CHAR_WIDTH + PADDING;
+  const infoX = PADDING + asciiCols * ASCII_CHAR_WIDTH + GAP;
+  const width = Math.round(infoX + maxInfoChars * CHAR_WIDTH + PADDING);
 
-  const headerY = PADDING + FONT_SIZE;
-  const bodyStartY = headerY + LINE_HEIGHT;
-  const height = bodyStartY + totalRows * LINE_HEIGHT + PADDING;
+  const asciiHeight = asciiLines.length * ASCII_LINE_HEIGHT;
+  const infoHeight = infoLines.length * LINE_HEIGHT;
+  const contentHeight = Math.max(asciiHeight, infoHeight);
+  const height = Math.round(PADDING * 2 + contentHeight);
+
+  // Vertically center whichever column is shorter.
+  const asciiTop = PADDING + (contentHeight - asciiHeight) / 2;
+  const infoTop = PADDING + (contentHeight - infoHeight) / 2;
 
   const parts: string[] = [];
 
-  artGrid.forEach((row, y) => {
-    row.forEach((cell, x) => {
-      if (cell.char === " ") return;
-      const color = theme.art[cell.toneIndex % theme.art.length];
-      parts.push(
-        `<text x="${artColStart + x * CHAR_WIDTH}" y="${bodyStartY + y * LINE_HEIGHT}" font-size="${FONT_SIZE}" font-family="Consolas, 'Courier New', monospace" fill="${color}">${escapeXml(
-          cell.char
-        )}</text>`
-      );
-    });
+  asciiLines.forEach((line, i) => {
+    if (!line) return;
+    const y = asciiTop + (i + 1) * ASCII_LINE_HEIGHT - 3;
+    parts.push(
+      `  <text x="${PADDING}" y="${y}" fill="${theme.art}" font-family="${MONO_FONT}" font-size="${ASCII_FONT_SIZE}" xml:space="preserve">${escapeXml(
+        line
+      )}</text>`
+    );
   });
 
   infoLines.forEach((line, i) => {
-    const y = bodyStartY + i * LINE_HEIGHT;
+    const y = infoTop + (i + 1) * LINE_HEIGHT - 5;
     const tspans = line.segments
       .map((seg) => `<tspan fill="${seg.fill}">${escapeXml(seg.text)}</tspan>`)
       .join("");
     parts.push(
-      `<text x="${infoColStart}" y="${y}" xml:space="preserve" font-size="${FONT_SIZE}" font-family="Consolas, 'Courier New', monospace">${tspans}</text>`
+      `  <text x="${infoX}" y="${y}" xml:space="preserve" font-size="${FONT_SIZE}" font-family="${MONO_FONT}">${tspans}</text>`
     );
   });
 
-  return `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg">
-<rect x="0" y="0" width="${width}" height="${height}" rx="12" fill="${theme.bg}" stroke="${theme.border}" stroke-width="1"/>
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="ASCII GitHub profile card for ${escapeXml(config.githubUsername)}">
+  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="12" fill="${theme.bg}" stroke="${theme.border}" stroke-width="1"/>
 ${parts.join("\n")}
 </svg>`;
 }
 
 async function main() {
   const config: Config = JSON.parse(readFileSync(CONFIG_PATH, "utf-8"));
-  const stats = await fetchStats(config.githubUsername);
-  const artGrid = await resolveArtGrid(config, stats);
+  const [stats, asciiByTheme] = await Promise.all([
+    fetchStats(config.githubUsername),
+    resolveAsciiByTheme(config),
+  ]);
 
   mkdirSync(OUTPUT_DIR, { recursive: true });
-  writeFileSync(path.join(OUTPUT_DIR, "card-light.svg"), buildCard(config, stats, artGrid, THEMES.light));
-  writeFileSync(path.join(OUTPUT_DIR, "card-dark.svg"), buildCard(config, stats, artGrid, THEMES.dark));
+  writeFileSync(
+    path.join(OUTPUT_DIR, "card-light.svg"),
+    buildCard(config, stats, asciiByTheme.light, THEMES.light)
+  );
+  writeFileSync(
+    path.join(OUTPUT_DIR, "card-dark.svg"),
+    buildCard(config, stats, asciiByTheme.dark, THEMES.dark)
+  );
 
   console.log(`Generated profile card for ${config.githubUsername}:`, stats);
 }
