@@ -4,7 +4,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-card/output/card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./profile-card/output/card-light.svg">
-    <img alt="Abhisek Roy profile card" src="./profile-card/output/card-light.svg">
+    <img alt="Abhisek Roy profile card" src="./profile-card/output/card-dark.svg">
   </picture>
 </p>
 
