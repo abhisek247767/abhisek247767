@@ -1,69 +1,375 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1064" height="526" viewBox="0 0 1064 526" role="img" aria-label="ASCII GitHub profile card for abhisek247767">
-  <rect x="0.5" y="0.5" width="1063" height="525" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
-  <text x="28" y="53.80000000000002" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                                         : ::</text>
-  <text x="28" y="63.40000000000002" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                                  ::::::: :::::::::::</text>
-  <text x="28" y="73.00000000000001" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                         :::::: :::::         : :::  : :::</text>
-  <text x="28" y="82.60000000000002" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                        :::: : :: :  ::: :::: : : :         ::::::</text>
-  <text x="28" y="92.20000000000002" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                      ::     ::: : :::: :  : : : : : :         ::::</text>
-  <text x="28" y="101.80000000000001" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                     :       : :: ::      : ::: :                ::</text>
-  <text x="28" y="111.40000000000002" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                    :      ::    ::      ::: ::::                ::</text>
-  <text x="28" y="121.00000000000001" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                           ::: : :: : : ::::: :      :::::_::::. ::</text>
-  <text x="28" y="130.60000000000002" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                    :      ::   :  :::__--_______--_j;jjjjjjjjjj/</text>
-  <text x="28" y="140.20000000000002" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                    :   :  :   ::   |uooooo@o@o@oooooooooooxxxxxx:</text>
-  <text x="28" y="149.8" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                       :   : ::::_juoooooo@o@@@o@o@ooooooooooooxx|</text>
-  <text x="28" y="159.4" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                         :  :::jxooooooooooooo@@o@oooooooooooxxxxx|</text>
-  <text x="28" y="169" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                     :   ::::jjjxoooooooooooooooooooooooooxx=!!!:::</text>
-  <text x="28" y="178.60000000000002" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                        ::::::jxoooooooxjj:!:::::!==xxxxx=:: :::::::</text>
-  <text x="28" y="188.20000000000002" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                      : :::jjjxxxxooxxj:jj==j::::::::!jj:::::jj=!jj</text>
-  <text x="28" y="197.8" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                          ::::jujj__jj:: :jj)::::jjxx::_. ::|xcjj:j;</text>
-  <text x="28" y="207.4" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                      \____::jxooogxxxx;|uxxjj:jjxoxx:goocixjjjjjxxo|</text>
-  <text x="28" y="217" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                      ):j1xx:jxoooooguxj:xxxuuuxoooxj\oo@oy1xxxxxoox|</text>
-  <text x="28" y="226.60000000000002" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                     |:_x;jj;jxooooooooguzoooooooxn|uoooo@o;j==vvjjjj</text>
-  <text x="28" y="236.20000000000002" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                      xxx|:|xjxxoooooooooguuuuuuujjooooooooxxooooooxj</text>
-  <text x="28" y="245.8" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                      |xxxxjxjjxxoooooooooooooooxxxoe*~!=j):jxoooxxxj</text>
-  <text x="28" y="255.39999999999998" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                       /xooxxjjjxxxooooooooooooxxoo;:::::::::|xxxxxj|</text>
-  <text x="28" y="265" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                        /oooojjjjxxxxxxxxxxxxxxxvvvxj::___.::::!xxjj|</text>
-  <text x="28" y="274.6" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                         /xxo:::jjxxxxxxxxxxoo]:::!!!j!===j:::  |xj:</text>
-  <text x="28" y="284.20000000000005" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                              :::jjjjjxxxxxxxx|:\uxxxxxxxxxjjj;:jj:</text>
-  <text x="28" y="293.8" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                               ::::jjjjjjjjjxxj:xoooxxjjjjjjxxj ::</text>
-  <text x="28" y="303.4" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                               |:: ::::::j::jjj:jxoooxgxoxxxxj:</text>
-  <text x="28" y="313" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                                jj:    ::::  ::::!xxxoxxxxxj!:   !su-.</text>
-  <text x="28" y="322.6" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                         :    .!jjj::            ::|jj!j::::       :+x/: ::::::: :</text>
-  <text x="28" y="332.20000000000005" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                       ::     ; jjjj::::                      :.     /|// ::::::::::::::</text>
-  <text x="28" y="341.79999999999995" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                    _:::::   ||  jj:::::::::                  ::      !q@/::::::::::::::::::</text>
-  <text x="28" y="351.4" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                  _y:::::::::||   :j::::::::::::: :    :    : ::|    ::/Q@::::::: ::::::::::::</text>
-  <text x="28" y="361" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">                ::'l.::::::::|o/   ::::::::::::::: ::: :   ::::j|    :::|e::::: ::::::::::::_--//</text>
-  <text x="28" y="370.6" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">            :::::::_g:::::::: |o/::::::::::::::::::::: :   :j):    :::::- ::::::::: :::::_\g@@@@@/.</text>
-  <text x="28" y="380.20000000000005" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">        ::::::::\gg\\:::::::::|$5;::::::::::::::::::::    |j:`    :::::  ::::::::: ::::\g@@@@@@@@@//</text>
-  <text x="28" y="389.79999999999995" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">     ::::::::::!@\\:::::::::::::.|yj::::::::::::::: : ::_:!`     ::::  ::::::::::::::\@@@@@@@@@@@@@@</text>
-  <text x="28" y="399.4" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">  :::: ::::::::  :::: ::::::::  :|xxxjj::::::::::::::::_/ __:   ::: ::::::::::::::::\@@@@@@@@@@@oo@U</text>
-  <text x="28" y="409" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">:::: :   ::::: :   :::: :::::::: '/xooxxuxxj;_;:::::\ggoyf--`  : ::::::::::::::::::|@@@@@@@X-=::::::</text>
-  <text x="28" y="418.6" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">::::::::   : :: : : : :: :::: :::_.!ooooooooooooxug@@p\\      ::::::::::::::::::::|@@@@@@\::::\ggggg</text>
-  <text x="28" y="428.20000000000005" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">___::: :::  : :: : ::: :     |oYY^^&quot;---5gg@@gyqoo@o\\     ::::::::::::::::::::::::|@@@@@\:_\g@@@@o@@</text>
-  <text x="28" y="437.79999999999995" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">@@@@@@og/_.: : : :  :::::::  _.          /go@oxwy\   _::::::::::::::::::::::::::::!o@@@|_zY----+!!j:</text>
-  <text x="28" y="447.4" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">@@@@@@@@@@@// : : :  : :: ::::x:          //@|q|\   !!: : :::::::::::::::::_--gggggo@@}: :  ::::::::</text>
-  <text x="28" y="457" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">@@@@@@@@@@@@@/ ::: : :: :: : :i;::::::::: ::/g@|: _;: ::::::::::::__----gg@@@@@@o@@@@\::::::::::::::</text>
-  <text x="28" y="466.6" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">@@@@@@@@@@@o@@/ : : : ::::::::_:: : : ::: : |@\ :_y\ : :::::_--g@@@@@@@@@@@@@@@@@o@@]:::::::::::::j:</text>
-  <text x="28" y="476.20000000000005" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" font-size="8" xml:space="preserve">UUUUUUQQo@@@@@@; : :  ::: :: :|j:::::: :::::|| :iy: :::__gg@@@@@@@@@@@@@@@@@@@@@@@o@|::::::::j:j:j:j</text>
-  <text x="540" y="45.400000000000006" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#ffffff">- abhisek@roy --------------------------------------</tspan></text>
-  <text x="540" y="67.80000000000001" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#d18616">Role:                  </tspan><tspan fill="#c9d1d9">Full-Stack Software Developer</tspan></text>
-  <text x="540" y="90.2" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#d18616">OS:                    </tspan><tspan fill="#c9d1d9">Windows 11, Ubuntu</tspan></text>
-  <text x="540" y="112.60000000000001" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#d18616">Experience:            </tspan><tspan fill="#c9d1d9">Software Engineer</tspan></text>
-  <text x="540" y="135" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#d18616">IDE:                   </tspan><tspan fill="#c9d1d9">IntelliJ IDEA, VS Code, Eclipse</tspan></text>
-  <text x="540" y="157.4" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#d18616">Languages.Programming: </tspan><tspan fill="#c9d1d9">Java, TypeScript, JavaScript, Python</tspan></text>
-  <text x="540" y="179.8" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#d18616">Languages.Web:         </tspan><tspan fill="#c9d1d9">HTML, CSS, Tailwind</tspan></text>
-  <text x="540" y="202.20000000000002" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#d18616">Languages.Real:        </tspan><tspan fill="#c9d1d9">English, Bengali</tspan></text>
-  <text x="540" y="224.60000000000002" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#d18616">Frameworks:            </tspan><tspan fill="#c9d1d9">Spring Boot, React, Angular, Node.js</tspan></text>
-  <text x="540" y="247.00000000000003" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#d18616">Hobbies.Software:      </tspan><tspan fill="#c9d1d9">Open Source, Building Projects</tspan></text>
-  <text x="540" y="269.40000000000003" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#d18616">Hobbies.Other:         </tspan><tspan fill="#c9d1d9">Photography, Music, Coffee</tspan></text>
-  <text x="540" y="291.8" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#ffffff">- Contact ------------------------------------------</tspan></text>
-  <text x="540" y="314.20000000000005" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#d18616">Email:    </tspan><tspan fill="#c9d1d9">abhisekroy169@gmail.com</tspan></text>
-  <text x="540" y="336.6" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#d18616">LinkedIn: </tspan><tspan fill="#c9d1d9">royabhisek247767</tspan></text>
-  <text x="540" y="359.00000000000006" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#d18616">X:        </tspan><tspan fill="#c9d1d9">@abhisekroy169</tspan></text>
-  <text x="540" y="381.40000000000003" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#d18616">GitHub:   </tspan><tspan fill="#c9d1d9">abhisek247767</tspan></text>
-  <text x="540" y="403.8" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#d18616">Website:  </tspan><tspan fill="#c9d1d9">abhisek247767.github.io/AbhisekRoy-SDE</tspan></text>
-  <text x="540" y="426.20000000000005" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#ffffff">- GitHub Stats -------------------------------------</tspan></text>
-  <text x="540" y="448.6" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#d18616">Repos:        </tspan><tspan fill="#c9d1d9">72</tspan><tspan fill="#d18616"> | </tspan><tspan fill="#d18616">Stars:        </tspan><tspan fill="#c9d1d9">184</tspan></text>
-  <text x="540" y="471.00000000000006" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#d18616">Commits:      </tspan><tspan fill="#c9d1d9">1,534</tspan><tspan fill="#d18616"> | </tspan><tspan fill="#d18616">Followers:    </tspan><tspan fill="#c9d1d9">125</tspan></text>
-  <text x="540" y="493.40000000000003" xml:space="preserve" font-size="14" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"><tspan fill="#d18616">Lines of Code on GitHub: </tspan><tspan fill="#c9d1d9">2,478</tspan><tspan fill="#c9d1d9"> (</tspan><tspan fill="#3fb950">1,983++</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#f85149">495--</tspan><tspan fill="#c9d1d9">)</tspan></text>
+<svg width="904.8" height="577.2" viewBox="0 0 904.8 577.2" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="0" width="904.8" height="577.2" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="166.8" y="105.20000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">Z</text>
+<text x="175.20000000000002" y="105.20000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">q</text>
+<text x="183.6" y="105.20000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">b</text>
+<text x="192" y="105.20000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">b</text>
+<text x="200.4" y="105.20000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">k</text>
+<text x="208.8" y="105.20000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">d</text>
+<text x="217.20000000000002" y="105.20000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">Z</text>
+<text x="116.4" y="127.60000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">w</text>
+<text x="124.80000000000001" y="127.60000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">o</text>
+<text x="133.2" y="127.60000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">@</text>
+<text x="141.60000000000002" y="127.60000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="150" y="127.60000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="158.4" y="127.60000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="166.8" y="127.60000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="175.20000000000002" y="127.60000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="183.6" y="127.60000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="192" y="127.60000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="200.4" y="127.60000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="208.8" y="127.60000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="217.20000000000002" y="127.60000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="225.60000000000002" y="127.60000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="234" y="127.60000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="242.4" y="127.60000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="250.8" y="127.60000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">%</text>
+<text x="259.20000000000005" y="127.60000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">d</text>
+<text x="99.60000000000001" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">Z</text>
+<text x="108" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="116.4" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="124.80000000000001" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="133.2" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="141.60000000000002" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="150" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="158.4" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="166.8" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="175.20000000000002" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="183.6" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="192" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="200.4" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="208.8" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="217.20000000000002" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="225.60000000000002" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="234" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="242.4" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="250.8" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="259.20000000000005" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="267.6" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="276" y="150" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">%</text>
+<text x="99.60000000000001" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="108" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="116.4" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="124.80000000000001" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="133.2" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="141.60000000000002" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="150" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="158.4" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="166.8" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="175.20000000000002" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="183.6" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">B</text>
+<text x="192" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">@</text>
+<text x="200.4" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="208.8" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="217.20000000000002" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="225.60000000000002" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="234" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">@</text>
+<text x="242.4" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">8</text>
+<text x="250.8" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">%</text>
+<text x="259.20000000000005" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">%</text>
+<text x="267.6" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="276" y="172.40000000000003" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="99.60000000000001" y="194.8" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">%</text>
+<text x="108" y="194.8" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="116.4" y="194.8" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="124.80000000000001" y="194.8" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="133.2" y="194.8" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="141.60000000000002" y="194.8" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="150" y="194.8" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">@</text>
+<text x="276" y="194.8" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">w</text>
+<text x="99.60000000000001" y="217.20000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">q</text>
+<text x="108" y="217.20000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="116.4" y="217.20000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="124.80000000000001" y="217.20000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="133.2" y="217.20000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">k</text>
+<text x="276" y="217.20000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">q</text>
+<text x="108" y="239.60000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="116.4" y="239.60000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="124.80000000000001" y="239.60000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">B</text>
+<text x="133.2" y="239.60000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">w</text>
+<text x="175.20000000000002" y="239.60000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">W</text>
+<text x="183.6" y="239.60000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">o</text>
+<text x="192" y="239.60000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">M</text>
+<text x="200.4" y="239.60000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="208.8" y="239.60000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="217.20000000000002" y="239.60000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">*</text>
+<text x="225.60000000000002" y="239.60000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">a</text>
+<text x="234" y="239.60000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">o</text>
+<text x="242.4" y="239.60000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">@</text>
+<text x="250.8" y="239.60000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="259.20000000000005" y="239.60000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">W</text>
+<text x="267.6" y="239.60000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">&amp;</text>
+<text x="276" y="239.60000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">#</text>
+<text x="284.40000000000003" y="239.60000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">d</text>
+<text x="292.8" y="239.60000000000002" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">b</text>
+<text x="124.80000000000001" y="262" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">*</text>
+<text x="133.2" y="262" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">h</text>
+<text x="166.8" y="262" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">p</text>
+<text x="175.20000000000002" y="262" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">M</text>
+<text x="200.4" y="262" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">a</text>
+<text x="225.60000000000002" y="262" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">k</text>
+<text x="292.8" y="262" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">b</text>
+<text x="225.60000000000002" y="306.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">o</text>
+<text x="234" y="306.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">&amp;</text>
+<text x="242.4" y="306.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">W</text>
+<text x="250.8" y="306.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">@</text>
+<text x="108" y="329.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">w</text>
+<text x="141.60000000000002" y="329.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">W</text>
+<text x="208.8" y="329.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">M</text>
+<text x="225.60000000000002" y="329.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">o</text>
+<text x="234" y="329.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">w</text>
+<text x="242.4" y="329.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">w</text>
+<text x="250.8" y="329.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">8</text>
+<text x="259.20000000000005" y="329.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="267.6" y="329.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">q</text>
+<text x="284.40000000000003" y="329.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">b</text>
+<text x="133.2" y="351.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">8</text>
+<text x="141.60000000000002" y="351.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="150" y="351.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">@</text>
+<text x="158.4" y="351.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">W</text>
+<text x="166.8" y="351.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">m</text>
+<text x="200.4" y="351.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">b</text>
+<text x="267.6" y="351.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="276" y="351.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">Z</text>
+<text x="116.4" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">m</text>
+<text x="124.80000000000001" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="133.2" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="141.60000000000002" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">M</text>
+<text x="158.4" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="166.8" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="175.20000000000002" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="183.6" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="192" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="200.4" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="208.8" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="259.20000000000005" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="267.6" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="276" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">w</text>
+<text x="301.2" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="309.6" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">8</text>
+<text x="318" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">w</text>
+<text x="385.2" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">Z</text>
+<text x="393.6" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">m</text>
+<text x="402" y="374" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">q</text>
+<text x="108" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">d</text>
+<text x="116.4" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="124.80000000000001" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="141.60000000000002" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="166.8" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">M</text>
+<text x="175.20000000000002" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="183.6" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="192" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="200.4" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="208.8" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="217.20000000000002" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="225.60000000000002" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="234" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="242.4" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="250.8" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="259.20000000000005" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="267.6" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="276" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="284.40000000000003" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="309.6" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="318" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="326.40000000000003" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="334.8" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="343.2" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="351.6" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">@</text>
+<text x="360" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">%</text>
+<text x="368.40000000000003" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">&amp;</text>
+<text x="376.8" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">M</text>
+<text x="385.2" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">*</text>
+<text x="393.6" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">o</text>
+<text x="402" y="396.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">a</text>
+<text x="82.80000000000001" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">B</text>
+<text x="108" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="116.4" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">M</text>
+<text x="124.80000000000001" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="150" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="158.4" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="166.8" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">q</text>
+<text x="192" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">q</text>
+<text x="200.4" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">h</text>
+<text x="208.8" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">@</text>
+<text x="217.20000000000002" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="225.60000000000002" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="234" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="242.4" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="250.8" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">h</text>
+<text x="267.6" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">Z</text>
+<text x="276" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="284.40000000000003" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="292.8" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="309.6" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">Z</text>
+<text x="318" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="326.40000000000003" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="334.8" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="343.2" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="351.6" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="360" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="368.40000000000003" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">W</text>
+<text x="402" y="418.80000000000007" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">o</text>
+<text x="49.2" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">a</text>
+<text x="57.6" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">B</text>
+<text x="66" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="74.4" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="108" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="116.4" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">*</text>
+<text x="124.80000000000001" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">W</text>
+<text x="133.2" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="158.4" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">*</text>
+<text x="166.8" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="175.20000000000002" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="183.6" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">@</text>
+<text x="192" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">@</text>
+<text x="200.4" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="208.8" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="217.20000000000002" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="225.60000000000002" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="234" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="242.4" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">h</text>
+<text x="259.20000000000005" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="267.6" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="276" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="284.40000000000003" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">M</text>
+<text x="292.8" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="301.2" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="309.6" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="318" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="326.40000000000003" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="334.8" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="343.2" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="351.6" y="441.20000000000005" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">Z</text>
+<text x="24" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">B</text>
+<text x="32.4" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="40.8" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="49.2" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="57.6" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="66" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="74.4" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="82.80000000000001" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">%</text>
+<text x="91.2" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="99.60000000000001" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="108" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">&amp;</text>
+<text x="116.4" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">*</text>
+<text x="124.80000000000001" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">k</text>
+<text x="133.2" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">&amp;</text>
+<text x="141.60000000000002" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="192" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">m</text>
+<text x="200.4" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">b</text>
+<text x="208.8" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">@</text>
+<text x="250.8" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">B</text>
+<text x="259.20000000000005" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="267.6" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="276" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="284.40000000000003" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="292.8" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="301.2" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">@</text>
+<text x="309.6" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">@</text>
+<text x="318" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="326.40000000000003" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="334.8" y="463.6" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="24" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">a</text>
+<text x="32.4" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">o</text>
+<text x="40.8" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">*</text>
+<text x="49.2" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">&amp;</text>
+<text x="57.6" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="66" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="74.4" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="82.80000000000001" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="91.2" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="99.60000000000001" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">8</text>
+<text x="108" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">W</text>
+<text x="116.4" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="124.80000000000001" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="133.2" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">q</text>
+<text x="150" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">%</text>
+<text x="234" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">W</text>
+<text x="242.4" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="250.8" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="259.20000000000005" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="267.6" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="276" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="284.40000000000003" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="292.8" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="301.2" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="309.6" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="318" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="326.40000000000003" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="334.8" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="368.40000000000003" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">M</text>
+<text x="376.8" y="486" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">d</text>
+<text x="74.4" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="82.80000000000001" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="91.2" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="99.60000000000001" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="108" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">*</text>
+<text x="116.4" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">*</text>
+<text x="124.80000000000001" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="141.60000000000002" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">d</text>
+<text x="150" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="158.4" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="166.8" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="175.20000000000002" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="183.6" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">q</text>
+<text x="208.8" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">B</text>
+<text x="217.20000000000002" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="225.60000000000002" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="234" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="242.4" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="250.8" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="259.20000000000005" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="267.6" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="276" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">B</text>
+<text x="284.40000000000003" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">W</text>
+<text x="292.8" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">*</text>
+<text x="301.2" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">h</text>
+<text x="360" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="368.40000000000003" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">&amp;</text>
+<text x="376.8" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">#</text>
+<text x="385.2" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">*</text>
+<text x="393.6" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">*</text>
+<text x="402" y="508.4000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">o</text>
+<text x="82.80000000000001" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="91.2" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="99.60000000000001" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="108" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">M</text>
+<text x="116.4" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">o</text>
+<text x="124.80000000000001" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">8</text>
+<text x="133.2" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">m</text>
+<text x="150" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="158.4" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">@</text>
+<text x="166.8" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="175.20000000000002" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="183.6" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="208.8" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">8</text>
+<text x="217.20000000000002" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">w</text>
+<text x="225.60000000000002" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="234" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">$</text>
+<text x="351.6" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">o</text>
+<text x="360" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">#</text>
+<text x="368.40000000000003" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">#</text>
+<text x="376.8" y="530.8000000000001" font-size="14" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">a</text>
+<text x="444" y="60.400000000000006" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#ffffff">- abhisek@roy --------------------------------------</tspan></text>
+<text x="444" y="82.80000000000001" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#d18616">Role:                  </tspan><tspan fill="#c9d1d9">Full-Stack Software Developer</tspan></text>
+<text x="444" y="105.20000000000002" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#d18616">OS:                    </tspan><tspan fill="#c9d1d9">Windows 11, Ubuntu</tspan></text>
+<text x="444" y="127.60000000000001" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#d18616">Experience:            </tspan><tspan fill="#c9d1d9">Software Engineer</tspan></text>
+<text x="444" y="150" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#d18616">IDE:                   </tspan><tspan fill="#c9d1d9">IntelliJ IDEA, VS Code, Eclipse</tspan></text>
+<text x="444" y="172.40000000000003" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#d18616">Languages.Programming: </tspan><tspan fill="#c9d1d9">Java, TypeScript, JavaScript, Python</tspan></text>
+<text x="444" y="194.8" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#d18616">Languages.Web:         </tspan><tspan fill="#c9d1d9">HTML, CSS, Tailwind</tspan></text>
+<text x="444" y="217.20000000000002" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#d18616">Languages.Real:        </tspan><tspan fill="#c9d1d9">English, Bengali</tspan></text>
+<text x="444" y="239.60000000000002" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#d18616">Frameworks:            </tspan><tspan fill="#c9d1d9">Spring Boot, React, Angular, Node.js</tspan></text>
+<text x="444" y="262" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#d18616">Hobbies.Software:      </tspan><tspan fill="#c9d1d9">Open Source, Building Projects</tspan></text>
+<text x="444" y="284.40000000000003" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#d18616">Hobbies.Other:         </tspan><tspan fill="#c9d1d9">Photography, Music, Coffee</tspan></text>
+<text x="444" y="306.80000000000007" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#ffffff">- Contact ------------------------------------------</tspan></text>
+<text x="444" y="329.20000000000005" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#d18616">Email:    </tspan><tspan fill="#c9d1d9">abhisekroy169@gmail.com</tspan></text>
+<text x="444" y="351.6" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#d18616">LinkedIn: </tspan><tspan fill="#c9d1d9">royabhisek247767</tspan></text>
+<text x="444" y="374" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#d18616">X:        </tspan><tspan fill="#c9d1d9">@abhisekroy169</tspan></text>
+<text x="444" y="396.4000000000001" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#d18616">GitHub:   </tspan><tspan fill="#c9d1d9">abhisek247767</tspan></text>
+<text x="444" y="418.80000000000007" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#d18616">Website:  </tspan><tspan fill="#c9d1d9">abhisek247767.github.io/AbhisekRoy-SDE</tspan></text>
+<text x="444" y="441.20000000000005" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#ffffff">- GitHub Stats -------------------------------------</tspan></text>
+<text x="444" y="463.6" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#d18616">Repos:        </tspan><tspan fill="#c9d1d9">72</tspan><tspan fill="#d18616"> | </tspan><tspan fill="#d18616">Stars:        </tspan><tspan fill="#c9d1d9">184</tspan></text>
+<text x="444" y="486" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#d18616">Commits:      </tspan><tspan fill="#c9d1d9">1,534</tspan><tspan fill="#d18616"> | </tspan><tspan fill="#d18616">Followers:    </tspan><tspan fill="#c9d1d9">125</tspan></text>
+<text x="444" y="508.4000000000001" xml:space="preserve" font-size="14" font-family="Consolas, 'Courier New', monospace"><tspan fill="#d18616">Lines of Code on GitHub: </tspan><tspan fill="#c9d1d9">2,477</tspan><tspan fill="#c9d1d9"> (</tspan><tspan fill="#3fb950">1,982++</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#f85149">495--</tspan><tspan fill="#c9d1d9">)</tspan><tspan fill="#d18616"> | </tspan></text>
 </svg>

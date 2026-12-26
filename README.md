@@ -14,7 +14,7 @@
 
 
 <h2 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Abhisek+Roy;Full-Stack+Software+Developer;+Open+Source+Contributor;" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Abhisek+Roy;Full-Stack+Software+Engineer;+AI+Enthusiast;Agentic+AI+Developer;+Open+Source+Contributor;" />
 </h2>
 
 
@@ -26,7 +26,7 @@
 
 - 💬 Ask me about **Java , SpringMVC , Springboot , NodeJS , React , Angular**
 
-- 🌱 I’m currently exploring **Generative AI and Microservices**
+- 🌱 I’m currently exploring **Agentic AI and n8n Automation**
 
 - 📫 How to reach me **abhisekroy169@gmail.com**
 
@@ -87,7 +87,7 @@
 
 <h2><img src="https://media4.giphy.com/media/MIGbtLZoVjbl0bYbAd/giphy.gif?cid=ecf05e472t2h0i8d7dcjaoau9iqtchhr899hxmpxzzgc7lyw&rid=giphy.gif" width="30">LeetCode Stat</h2>
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/abhisek247767?theme=wtf&font=Chenla)
+![LeetCode Stats](https://leetcard.jacoblin.cool/abhisek247767?theme=catppuccinMocha&font=Chenla)
 
 
 
@@ -159,7 +159,8 @@ ASP.NET                  1 repo              █░░░░░░░░░░�
 
 <h2 align="center" >🏆 Github Trophies</h2>
 
- <p align="left"> <a href="https://gh-trophy.cdnsoft.net"><img src="https://gh-trophy.cdnsoft.net/?username=abhisek247767&theme=discord&title=Stars,Followers,Repositories,Issues,Commits,PullRequests,Reviews,MultiLanguage,Experience" alt="abhisek247767" /></a></p>
+ <p align="left"> <a href="https://gh-trophy.cdnsoft.net"><img src="https://github-profile-repo.vercel.app/?username=abhisek247767&theme=discord&title=Stars,Followers,Repositories,Issues,Commits,PullRequests,Reviews,MultiLanguage,Experience" alt="abhisek247767" /></a></p>
+
 
 
  <div align="center">
@@ -200,7 +201,7 @@ ASP.NET                  1 repo              █░░░░░░░░░░�
 </div>
 
 <!-- BIRTHDAY_MESSAGE_START -->
-<h3 align="center">🎉 Only <strong>218 days</strong> left until <em>Abhisek </em>'s birthday! 🎂</h3>
+<h3 align="center">🎉 Only <strong>58 days</strong> left until <em>Abhisek </em>'s birthday! 🎂</h3>
 <!-- BIRTHDAY_MESSAGE_END -->
 
 
